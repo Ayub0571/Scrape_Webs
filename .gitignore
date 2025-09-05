@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyCharm/IDE settings
+.idea/
+.vscode/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Logs
+*.log
+
+# Data files (if they are large or contain sensitive info)
+data/
+*.csv
+*.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
